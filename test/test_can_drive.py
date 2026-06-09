@@ -21,3 +21,7 @@ def test_can_drive_18_years():
 def test_can_drive_8_years():
     result = can_drive(8)
     assert result == False
+
+def test_can_drive_30_years():
+    result = can_drive(30)
+    assert result == True
